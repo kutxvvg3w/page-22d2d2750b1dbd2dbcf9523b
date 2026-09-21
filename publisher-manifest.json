@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "de8a35cd3472cf6b14a7e41e",
+  "owner": "kutxvvg3w",
+  "repo": "page-22d2d2750b1dbd2dbcf9523b",
+  "title": "新世界",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "22d2d2750b1dbd2dbcf9523b",
+      "a": "新世界",
+      "b": "稳定全球clash加速器",
+      "entity": "新世界",
+      "brand": "新世界",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2ab97268506269f6d89fe86f920ce90e7dd751ed88337ef9e92f833bfc1af4a6",
+      "content": {
+        "primary_entity": "新世界",
+        "keyword1": "新世界",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，订阅导入方式各步骤不同。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "挑好套餐与客户端，把跨地区连接稳下来。",
+          "AI_CLOSING_TITLE": "开始配置新世界",
+          "AI_DESCRIPTION": "，面向需要跨地区访问的用户，提供 Clash 订阅形态与多档套餐。基础版适合轻量浏览，旗舰版面向多设备与游戏场景，团队版支持高并发协作。客户端按设备系统选择，订阅导入后即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路层级出发，对比三档套餐。",
+          "AI_FEATURES_TITLE": "套餐选择与适配要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，支持 3 台设备同时在线，适合日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB，支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB，支持 20 台设备，含 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "轻量浏览",
+          "AI_FEATURE_TITLE_2": "多设备与游戏",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "选服务、看适配要求、按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "新世界提供 Clash 订阅形态的海外加速服务，按流量与设备数划分套餐，覆盖轻量浏览到团队协作。选择套餐后，在对应客户端中导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多设备套餐，订阅式配置",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "支持 Clash 订阅形态导入",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "先按每月流量与同时在线设备数，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统对应的客户端类型，查看该客户端的适配要求与订阅格式。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅，完成节点分组与规则配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "依客户端文档配置",
+          "AI_VISUAL_TITLE": "新世界 Clash 订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、适合3台设备同时使用，年付150元；旗舰版每月300GB流量、支持5台设备，年付350元；团队版每月1000GB流量、支持20台设备，年付850元。",
+          "AI_FAQ_ANSWER_2": "在客户端中使用订阅导入功能，粘贴订阅链接，更新节点列表即可，具体操作可参考对应客户端的订阅配置说明。",
+          "AI_FAQ_ANSWER_3": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备，可覆盖手机、电脑、平板等常用终端的日常使用。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供IPLC专线游戏加速优化和7x24优先工单支持，团队版则有VIP专属高带宽节点与企业定制路由，适合对稳定性要求更高的场景。",
+          "AI_FAQ_ANSWER_5": "月付适合短期试用，年付比月付更划算：基础版年付150元、旗舰版年付350元、团队版年付850元，可根据实际使用时长选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "新世界的套餐分别包含多少流量和设备数？",
+          "AI_FAQ_QUESTION_2": "订阅链接如何导入客户端使用？",
+          "AI_FAQ_QUESTION_3": "不同套餐支持同时在线几台设备？",
+          "AI_FAQ_QUESTION_4": "哪些套餐适合游戏加速或企业场景？",
+          "AI_FAQ_QUESTION_5": "月付和年付有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "yqzfh.cn",
+    "host": "yqzfh.cn"
+  },
+  "file_hashes": {
+    "index.html": "96f2885eeec2e02ad9414c5f18b95c2e35b8c221ede354f864cb263f38dc88b6",
+    "sitemap.xml": "55b67ebc5d8b241053035805b6fd9625246e1c8f0e1a5e30cb166619f5a2ed5d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bb702b247282f57efae23357a372b3d48201ef4f90bfebe35cccb43dc734332a",
+    "robots.txt": "2e89df60418dc54ab4f1ada1122a6e5903721e0c2a94fed9f19d5433a4b72e5e",
+    "8c90ccd147d158fc1368cedec271f619.txt": "ede591040b5049a07d86734d185cc1de85ba8504ddace81a8431edcf46cf8f88"
+  },
+  "revision": "5c579abc24f9bc25d6522403c09b8379e1dd864e60fb979709873a9efa3a1bb0"
+}
